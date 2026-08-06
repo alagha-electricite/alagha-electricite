@@ -751,16 +751,26 @@ const ServiceDetail = () => {
                   transition={{ duration: 0.6 }}
                   className={`flex flex-col ${idx % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'} gap-12 items-center`}
                 >
-                  <div className="w-full md:w-1/2">
-                    <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-gold/10 group">
-                      <img
-                        src={block.image}
-                        alt={block.title}
-                        className="w-full h-[350px] object-cover transition-transform duration-700 group-hover:scale-110"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                    </div>
-                  </div>
+                  
+<div className="w-full md:w-1/2">
+  <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-gold/10 group"
+    style={{ position: 'relative', width: '100%', paddingBottom: '56.25%' }}>
+    <img
+      src={block.image}
+      alt={block.title}
+      style={{
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        width: '100%',
+        height: '100%',
+        objectFit: 'cover',
+      }}
+      className="transition-transform duration-700 group-hover:scale-110"
+    />
+    <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+  </div>
+</div>
                   <div className="w-full md:w-1/2 space-y-6">
                     <h2 className="text-3xl md:text-4xl font-bold text-gold">{block.title}</h2>
                     <div className="w-16 h-1 bg-gold/50"></div>

@@ -17,7 +17,7 @@ const projects = [
     title: "Remplacement de tableau électrique – Mise en conformité",
     space: "Maison individuelle",
     location: "Dives-sur-Mer",
-    image: "/images/projects/remplacement-tableau-dives-sur-mer/remplacement-tableau-electrique-description-dives-sur-mer.png",
+    image: "/images/projects/remplacement-tableau-dives-sur-mer/remplacement-tableau-electrique-description-dives-sur-mer.webp",
     alt: "Remplacement d'un tableau électrique ancien et mise en conformité dans une habitation à Dives-sur-mer, description du projet de rénovation électrique.",
   },
   {
@@ -33,7 +33,7 @@ const projects = [
     title: "Recherche de panne & rétablissement de l'alimentation électrique",
     space: "Maison individuelle",
     location: "Cabourg",
-    image: "/images/projects/recherche-panne-cabourg/recherche-panne-retablissement-alimentation-description-cabourg.png",
+    image: "/images/projects/recherche-panne-cabourg/recherche-panne-retablissement-alimentation-description-cabourg.webp",
     alt: "Recherche de panne électrique et rétablissement de l'alimentation dans une habitation à Cabourg, description du diagnostic et de l'intervention.",
   },
 ];

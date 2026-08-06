@@ -47,31 +47,31 @@ const projectDetails = {
     space: "Maison individuelle",
     location: "Dives-sur-mer",
     gallery: [
-      "/images/projects/remplacement-tableau-dives-sur-mer/remplacement-tableau-electrique-description-dives-sur-mer.png",
-      "/images/projects/remplacement-tableau-dives-sur-mer/remplacement-tableau-electrique-contraintes-dives-sur-mer.png",
-      "/images/projects/remplacement-tableau-dives-sur-mer/remplacement-tableau-electrique-solution-dives-sur-mer.png",
-      "/images/projects/remplacement-tableau-dives-sur-mer/remplacement-tableau-electrique-resultat-dives-sur-mer.png",
+      "/images/projects/remplacement-tableau-dives-sur-mer/remplacement-tableau-electrique-description-dives-sur-mer.webp",
+      "/images/projects/remplacement-tableau-dives-sur-mer/remplacement-tableau-electrique-contraintes-dives-sur-mer.webp",
+      "/images/projects/remplacement-tableau-dives-sur-mer/remplacement-tableau-electrique-solution-dives-sur-mer.webp",
+      "/images/projects/remplacement-tableau-dives-sur-mer/remplacement-tableau-electrique-resultat-dives-sur-mer.webp",
     ],
     blocks: [
       {
         title: "📝 Description du projet",
         text: "Remplacement d'un **ancien tableau électrique à 2 rangées** par un **nouveau tableau moderne à 3 rangées**, plus sécurisé, mieux organisé et adapté aux besoins actuels de l'habitation.\n\nLe client souhaitait une **installation plus fiable**, avec des protections modernes et une meilleure capacité d'évolution pour les futurs équipements électriques.\n\nL'intervention a été réalisée dans le **respect des normes**, avec une attention particulière portée à la **sécurité**, à la **conformité** et à la **qualité des finitions**.",
-        image: "/images/projects/remplacement-tableau-dives-sur-mer/remplacement-tableau-electrique-description-dives-sur-mer.png"
+        image: "/images/projects/remplacement-tableau-dives-sur-mer/remplacement-tableau-electrique-description-dives-sur-mer.webp"
       },
       {
         title: "⚠️ Contraintes rencontrées",
         text: "- Ancien tableau devenu **insuffisant** pour les besoins actifs\n- Protections **obsolètes** et organisation limitée\n- Nécessité de conserver l'alimentation avec **interruption minimale**\n- **Réorganisation complète** des circuits existants",
-        image: "/images/projects/remplacement-tableau-dives-sur-mer/remplacement-tableau-electrique-contraintes-dives-sur-mer.png"
+        image: "/images/projects/remplacement-tableau-dives-sur-mer/remplacement-tableau-electrique-contraintes-dives-sur-mer.webp"
       },
       {
         title: "🛠️ Solution mise en place",
         text: "- Dépose de l'ancien tableau électrique\n- Installation d'un **nouveau tableau 3 rangées**\n- Mise en place de **protections modernes adaptées** (disjoncteurs, interrupteurs différentiels)\n- **Réorganisation complète** des circuits\n- **Identification claire** des départs\n- **Vérification finale** et contrôle de conformité",
-        image: "/images/projects/remplacement-tableau-dives-sur-mer/remplacement-tableau-electrique-solution-dives-sur-mer.png"
+        image: "/images/projects/remplacement-tableau-dives-sur-mer/remplacement-tableau-electrique-solution-dives-sur-mer.webp"
       },
       {
         title: "✅ Résultat",
         text: "- Installation **plus sûre** et **conforme aux normes**\n- Tableau électrique **moderne**, **évolutif** et mieux protégé\n- **Meilleure répartition** des circuits\n- **Préparation idéale** pour de futurs équipements\n- Finition **propre**, **claire** et **durable**",
-        image: "/images/projects/remplacement-tableau-dives-sur-mer/remplacement-tableau-electrique-resultat-dives-sur-mer.png"
+        image: "/images/projects/remplacement-tableau-dives-sur-mer/remplacement-tableau-electrique-resultat-dives-sur-mer.webp"
       }
     ],
     cta: "🎯 Vous avez un tableau ancien à remplacer ?",
@@ -119,31 +119,31 @@ const projectDetails = {
     space: "Maison individuelle",
     location: "Cabourg",
     gallery: [
-      "/images/projects/recherche-panne-cabourg/recherche-panne-retablissement-alimentation-description-cabourg.png",
-      "/images/projects/recherche-panne-cabourg/recherche-panne-retablissement-alimentation-contraintes-cabourg.png",
-      "/images/projects/recherche-panne-cabourg/recherche-panne-retablissement-alimentation-solution-cabourg.png",
-      "/images/projects/recherche-panne-cabourg/recherche-panne-retablissement-alimentation-resultat-cabourg.png",
+      "/images/projects/recherche-panne-cabourg/recherche-panne-retablissement-alimentation-description-cabourg.webp",
+      "/images/projects/recherche-panne-cabourg/recherche-panne-retablissement-alimentation-contraintes-cabourg.webp",
+      "/images/projects/recherche-panne-cabourg/recherche-panne-retablissement-alimentation-solution-cabourg.webp",
+      "/images/projects/recherche-panne-cabourg/recherche-panne-retablissement-alimentation-resultat-cabourg.webp",
     ],
     blocks: [
       {
         title: "📝 Description du projet",
         text: "**Intervention rapide** suite à une **coupure partielle d'électricité** dans une maison individuelle, affectant une grande partie de l'habitation.\n\nLe client constatait une **perte d'alimentation** sur plusieurs zones de la maison, sans origine clairement identifiable.\n\nL'objectif était de **localiser précisément la panne**, **sécuriser l'installation** et rétablir un fonctionnement normal dans les meilleurs délais.",
-        image: "/images/projects/recherche-panne-cabourg/recherche-panne-retablissement-alimentation-description-cabourg.png"
+        image: "/images/projects/recherche-panne-cabourg/recherche-panne-retablissement-alimentation-description-cabourg.webp"
       },
       {
         title: "⚠️ Contraintes rencontrées",
         text: "- **Origine de la panne** non visible immédiatement\n- Plusieurs circuits potentiellement concernés\n- **Vérification nécessaire** de plusieurs équipements électriques\n- **Intervention rapide** demandée pour **rétablir le confort** du logement",
-        image: "/images/projects/recherche-panne-cabourg/recherche-panne-retablissement-alimentation-contraintes-cabourg.png"
+        image: "/images/projects/recherche-panne-cabourg/recherche-panne-retablissement-alimentation-contraintes-cabourg.webp"
       },
       {
         title: "🛠️ Solution mise en place",
         text: "- **Contrôle complet** du tableau électrique\n- Vérification des **protections et disjoncteurs**\n- Tests des différents circuits concernés\n- **Recherche ciblée** sur plusieurs équipements\n- **Identification précise** de l'élément défectueux\n- **Réparation de la panne** et remise en service sécurisée",
-        image: "/images/projects/recherche-panne-cabourg/recherche-panne-retablissement-alimentation-solution-cabourg.png"
+        image: "/images/projects/recherche-panne-cabourg/recherche-panne-retablissement-alimentation-solution-cabourg.webp"
       },
       {
         title: "✅ Résultat",
         text: "- **Alimentation électrique rétablie** rapidement\n- Installation **sécurisée et vérifiée**\n- **Origine de la panne** clairement identifiée\n- **Fonctionnement normal** retrouvé dans toute la maison\n- Intervention **propre, rapide et durable**",
-        image: "/images/projects/recherche-panne-cabourg/recherche-panne-retablissement-alimentation-resultat-cabourg.png"
+        image: "/images/projects/recherche-panne-cabourg/recherche-panne-retablissement-alimentation-resultat-cabourg.webp"
       }
     ],
     cta: "🎯 Une panne électrique chez vous ?",
