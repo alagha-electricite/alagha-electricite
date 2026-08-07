@@ -29,7 +29,7 @@ const Services = () => {
         <div className="absolute inset-0 z-0 opacity-30">
           <img
             src="/images/shared/hero-electricien-tenue-uniforme-atelier-entreprise-ibrahim-alagha.webp"
-            alt="Services électriques professionnels par Alagha Électricité en Normandie : installation, dépannage, mise en conformité, vidéosurveillance et énergies renouvelables."
+            alt="Services électriques professionnels par ibrahim alagha Électricité en Normandie : installation, dépannage, mise en conformité, vidéosurveillance et énergies renouvelables."
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/60"></div>

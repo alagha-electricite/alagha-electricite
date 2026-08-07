@@ -4,13 +4,13 @@ import { ArrowLeft, CheckCircle2, PhoneCall } from 'lucide-react';
 import ReactMarkdown from 'react-markdown';
 import remarkBreaks from 'remark-breaks';
 
-const P1 = "/images/services/service-a-qui-s-adresse-particuliers-professionnels-alagha.jpg";
-const P2 = "/images/services/service-realisation-concrete-installation-electrique-ibrahim-alagha.png";
-const P3 = "/images/services/service-deroulement-intervention-electrique-etapes-ibrahim-alagha.png";
-const P4 = "/images/services/service-pourquoi-choisir-ibrahim-alagha-electricite-experience-fiabilite.png";
-const P5 = "/images/services/service-securite-conformite-normes-nf-c-15-100-alagha.png";
-const P6 = "/images/services/service-tarifs-avantage-nouveaux-clients-alagha-electricite.png";
-const P7 = "/images/services/service-zone-intervention-normandie-calvados-alagha.png";
+const P1 = "/images/services/service-a-qui-s-adresse-particuliers-professionnels-alagha.webp";
+const P2 = "/images/services/service-realisation-concrete-installation-electrique-ibrahim-alagha.webp";
+const P3 = "/images/services/service-deroulement-intervention-electrique-etapes-ibrahim-alagha.webp";
+const P4 = "/images/services/service-pourquoi-choisir-ibrahim-alagha-electricite-experience-fiabilite.webp";
+const P5 = "/images/services/service-securite-conformite-normes-nf-c-15-100-alagha.webp";
+const P6 = "/images/services/service-tarifs-avantage-nouveaux-clients-alagha-electricite.webp";
+const P7 = "/images/services/service-zone-intervention-normandie-calvados-alagha.webp";
 
 const serviceDetails = {
   "depannage": {
@@ -22,7 +22,7 @@ const serviceDetails = {
       {
         title: "Présentation du service",
         text: "Une **panne électrique** peut survenir à tout moment et perturber votre quotidien.\nNous proposons un service de **dépannage électrique rapide**, disponible **24h/7j**, pour rétablir votre installation en toute sécurité et dans les meilleurs délais.\n\nNotre priorité : identifier rapidement l'origine de la panne et apporter une **solution fiable**, sans intervention inutile.",
-        image: "/images/services/depannage-electrique/service-depannage-electrique-rapide-24h-7j-ibrahim-alagha.png"
+        image: "/images/services/depannage-electrique/service-depannage-electrique-rapide-24h-7j-ibrahim-alagha.webp"
       },
       {
         title: "À qui s'adresse ce service ?",
@@ -75,7 +75,7 @@ const serviceDetails = {
       {
         title: "Présentation du service",
         text: "Nous réalisons tous types de travaux d'**installation électrique** pour les logements et les locaux professionnels.\nChaque installation est pensée pour être **fonctionnelle, sécurisée et durable**, avec une attention particulière aux détails et aux **normes françaises**.\n\nNotre objectif : vous fournir une installation électrique **claire, propre et évolutive**, adaptée à vos besoins actuels et futurs.",
-        image: "/images/services/installation-electrique/service-installation-electrique-renovation-maison-alagha.png"
+        image: "/images/services/installation-electrique/service-installation-electrique-renovation-maison-alagha.webp"
       },
       {
         title: "À qui s'adresse ce service ?",
@@ -110,7 +110,7 @@ const serviceDetails = {
       {
         title: "Besoin d'une installation électrique fiable ?",
         text: "Ne laissez rien au hasard. Une installation de qualité est le gage de votre **confort** et de votre **sécurité**.\n\nContactez-nous pour une étude personnalisée.",
-        image: "/images/services/installation-electrique/besoin-installation-electrique-fiable-ibrahim-alagha-electricite.png"
+        image: "/images/services/installation-electrique/besoin-installation-electrique-fiable-ibrahim-alagha-electricite.webp"
       }
     ]
   },
@@ -123,7 +123,7 @@ const serviceDetails = {
       {
         title: "Présentation du service",
         text: "La **rénovation électrique** et la **mise aux normes** permettent de sécuriser et de moderniser une installation existante, qu'il s'agisse d'un logement ancien ou d'un bâtiment plus récent.\n\nNous intervenons pour **mettre à niveau** votre réseau électrique, améliorer son fonctionnement et garantir une installation **fiable, conforme et adaptée** à vos usages actuels.",
-        image: "/images/services/renovation-conformite/service-renovation-electrique-mise-aux-normes-alagha.png"
+        image: "/images/services/renovation-conformite/service-renovation-electrique-mise-aux-normes-alagha.webp"
       },
       {
         title: "À qui s'adresse ce service ?",
@@ -143,7 +143,7 @@ const serviceDetails = {
       {
         title: "Pourquoi rénover et mettre aux normes ?",
         text: "🔥 **Diminution** des risques d'incendie électrique\n⚠️ **Protection** des personnes contre les contacts dangereux\n⚡ **Amélioration** des performances du réseau électrique\n💡 Plus de **confort** et de flexibilité au quotidien\n📈 **Valorisation** de votre bien immobilier",
-        image: "/images/services/renovation-conformite/pourquoi-renover-mettre-aux-normes-electriques-ibrahim-alagha.png"
+        image: "/images/services/renovation-conformite/pourquoi-renover-mettre-aux-normes-electriques-ibrahim-alagha.webp"
       },
       {
         title: "Pourquoi nous choisir ?",
@@ -163,7 +163,7 @@ const serviceDetails = {
       {
         title: "Besoin de sécuriser votre installation électrique ?",
         text: "Ne prenez aucun risque. Une installation aux normes est la base de votre **sécurité**.\n\nContactez-nous pour un diagnostic.",
-        image: "/images/services/renovation-conformite/securiser-installation-electrique-conformite-normes-alagha.png"
+        image: "/images/services/renovation-conformite/securiser-installation-electrique-conformite-normes-alagha.webp"
       }
     ]
   },
@@ -176,7 +176,7 @@ const serviceDetails = {
       {
         title: "Présentation du service",
         text: "Nous concevons et installons des solutions d'**éclairage extérieur sur mesure**, pensées pour **mettre en valeur** vos espaces, améliorer la **sécurité** et créer une ambiance unique.\n\nChaque projet est étudié avec soin afin de proposer un éclairage **fonctionnel, esthétique** et parfaitement intégré à l'environnement.",
-        image: "/images/services/eclairage-exterieur/service-eclairage-exterieur-sur-mesure-jardin-terrasse-alagha.png"
+        image: "/images/services/eclairage-exterieur/service-eclairage-exterieur-sur-mesure-jardin-terrasse-alagha.webp"
       },
       {
         title: "À qui s'adresse ce service ?",
@@ -191,7 +191,7 @@ const serviceDetails = {
       {
         title: "Une approche artisanale et unique",
         text: "Nous préparons actuellement une collection d'**éclairages extérieurs uniques**,\nfabriqués **artisanalement en France**, qui seront proposés dans notre boutique à partir de **décembre 2026**.\n\n👉 D'ici là, nous intervenons pour :\n\n✅ Installer des solutions d'**éclairage extérieur sur mesure**\n✅ Conseiller et préparer des **projets personnalisés**\n✅ Anticiper des installations **évolutives** pour intégrer nos futurs modèles",
-        image: "/images/services/eclairage-exterieur/approche-artisanale-eclairage-exterieur-france-alagha.png"
+        image: "/images/services/eclairage-exterieur/approche-artisanale-eclairage-exterieur-france-alagha.webp"
       },
       {
         title: "Sécurité & qualité d'installation",
@@ -216,7 +216,7 @@ const serviceDetails = {
       {
         title: "Envie de sublimer vos espaces extérieurs ?",
         text: "Ne laissez pas vos extérieurs dans l'ombre. Un bel éclairage\nchange tout.\n\nContactez-nous pour une étude personnalisée.",
-        image: "/images/services/eclairage-exterieur/sublimer-espaces-exterieurs-eclairage-jardin-alagha.png"
+        image: "/images/services/eclairage-exterieur/sublimer-espaces-exterieurs-eclairage-jardin-alagha.webp"
       }
     ]
   },
@@ -229,7 +229,7 @@ const serviceDetails = {
       {
         title: "Présentation du service",
         text: "Nous concevons et installons des systèmes de **vidéosurveillance** adaptés à vos besoins, pour **sécuriser efficacement** les habitations et les locaux professionnels.\n\nChaque installation est pensée pour offrir une surveillance **fiable, continue et simple d'utilisation**, tout en respectant la configuration des lieux et les attentes du client.",
-        image: "/images/services/videosurveillance/service-videosurveillance-maison-entreprise-cameras-ibrahim-alagha.png"
+        image: "/images/services/videosurveillance/service-videosurveillance-maison-entreprise-cameras-ibrahim-alagha.webp"
       },
       {
         title: "À qui s'adresse ce service ?",
@@ -244,7 +244,7 @@ const serviceDetails = {
       {
         title: "Accès simple et contrôle à distance",
         text: "Selon la configuration choisie, votre système permet :\n\n📱 Consultation des **images à distance** (smartphone, tablette, ordinateur)\n⏺️ Enregistrement **continu** ou sur détection de mouvement\n🔔 **Alertes** en cas d'activité suspecte",
-        image: "/images/services/videosurveillance/acces-simple-controle-distance-videosurveillance-alagha.avif"
+        image: "/images/services/videosurveillance/acces-simple-controle-distance-videosurveillance-alagha.webp"
       },
       {
         title: "Sécurité, conformité & bonnes pratiques",
@@ -269,7 +269,7 @@ const serviceDetails = {
       {
         title: "Besoin de sécuriser votre habitation ou votre entreprise ?",
         text: "Ne laissez rien au hasard. La vidéosurveillance est un outil puissant pour votre **sérénité**.\n\nContactez-nous pour une étude personnalisée.",
-        image: "/images/services/videosurveillance/securiser-habitation-entreprise-videosurveillance-alagha.png"
+        image: "/images/services/videosurveillance/securiser-habitation-entreprise-videosurveillance-alagha.webp"
       }
     ]
   },
@@ -335,12 +335,12 @@ const serviceDetails = {
       {
         title: "Présentation du service",
         text: "Nous concevons, installons et maintenons des systèmes de **sécurité incendie** adaptés aux exigences des bâtiments professionnels et des établissements recevant du public (**ERP**).\n\nGrâce à une expérience significative acquise en France, nous intervenons sur des installations nécessitant **rigueur, conformité stricte et fiabilité absolue**.",
-        image: "/images/services/securite-incendie/service-securite-incendie-detecteur-fumee-erp-alagha.png"
+        image: "/images/services/securite-incendie/service-securite-incendie-detecteur-fumee-erp-alagha.webp"
       },
       {
         title: "Une expertise confirmée sur le terrain",
         text: "Nous avons participé à la mise en œuvre et à la maintenance de systèmes de sécurité incendie dans **plus de 200 sites**, notamment :\n\n🏥 **Hôpitaux**\n🏨 **Hôtels**\n🏭 **Sites industriels** et usines\n🏢 **Bâtiments professionnels** et ERP\n\nCette expérience nous permet d'anticiper les **contraintes techniques et réglementaires** propres à chaque type de bâtiment.",
-        image: "/images/services/securite-incendie/expertise-securite-incendie-terrain-alagha-electricite.jpg"
+        image: "/images/services/securite-incendie/expertise-securite-incendie-terrain-alagha-electricite.webp"
       },
       {
         title: "À qui s'adresse ce service ?",
@@ -375,7 +375,7 @@ const serviceDetails = {
       {
         title: "Besoin d'un système de sécurité incendie conforme et fiable ?",
         text: "Ne laissez rien au hasard. La sécurité incendie est une **priorité absolue**.\n\nContactez-nous pour une étude personnalisée.",
-        image: "/images/services/securite-incendie/systeme-securite-incendie-conforme-fiable-alagha.png"
+        image: "/images/services/securite-incendie/systeme-securite-incendie-conforme-fiable-alagha.webp"
       }
     ]
   },
@@ -388,7 +388,7 @@ const serviceDetails = {
       {
         title: "Présentation du service",
         text: "Nous installons des systèmes d'**interphone et de visiophone** permettant de **contrôler les accès**, d'identifier les visiteurs et de **sécuriser les entrées** des habitations et des locaux professionnels.\n\nChaque installation est pensée pour offrir une utilisation **simple, fiable** et adaptée à votre configuration.",
-        image: "/images/services/interphone-visiophone/service-interphone-visiophone-installation-alagha.png"
+        image: "/images/services/interphone-visiophone/service-interphone-visiophone-installation-alagha.webp"
       },
       {
         title: "À qui s'adresse ce service ?",
@@ -403,7 +403,7 @@ const serviceDetails = {
       {
         title: "Confort et sécurité au quotidien",
         text: "Selon la solution choisie, votre système permet :\n\n👁️ **Identifier** les visiteurs avant d'ouvrir\n🗣️ **Communiquer** facilement à distance\n🔓 **Contrôler** l'ouverture des accès\n📱 Utilisation **simple**, selon configuration\n\nNous vous accompagnons dans le choix du système le plus **adapté à vos besoins**.",
-        image: "/images/services/interphone-visiophone/confort-securite-interphone-visiophone-alagha.png"
+        image: "/images/services/interphone-visiophone/confort-securite-interphone-visiophone-alagha.webp"
       },
       {
         title: "Sécurité & bonnes pratiques",
@@ -428,7 +428,7 @@ const serviceDetails = {
       {
         title: "Améliorez le contrôle de vos accès",
         text: "Ne laissez plus n'importe qui entrer. Un visiophone est la base de votre **sécurité**.\n\nContactez-nous pour une étude personnalisée.",
-        image: "/images/services/interphone-visiophone/ameliorer-controle-acces-interphone-visiophone-alagha.png"
+        image: "/images/services/interphone-visiophone/ameliorer-controle-acces-interphone-visiophone-alagha.webp"
       }
     ]
   },
@@ -461,7 +461,7 @@ const serviceDetails = {
       {
         title: "Pourquoi installer une borne de recharge ?",
         text: "⚡ Recharge **plus rapide** et plus sûre qu'une prise classique\n🔒 **Protection** de votre installation électrique\n🚗 **Confort** d'utilisation au quotidien\n📈 **Valorisation** de votre bien immobilier\n🌱 Solution adaptée à la **mobilité électrique**",
-        image: "/images/services/borne-recharge-ve/pourquoi-installer-borne-recharge-vehicule-electrique-alagha.png"
+        image: "/images/services/borne-recharge-ve/pourquoi-installer-borne-recharge-vehicule-electrique-alagha.webp"
       },
       {
         title: "Pourquoi nous choisir ?",
@@ -552,12 +552,12 @@ const serviceDetails = {
       {
         title: "Présentation du service",
         text: "Nous vous proposons l'**installation et la motorisation de portails**, afin de faciliter l'accès à votre propriété tout en renforçant sa **sécurité** et son **confort** au quotidien.\n\nLa motorisation permet une ouverture **simple, rapide et sécurisée**, sans effort et sans sortir du véhicule.",
-        image: "/images/services/portail-motorise/service-portail-motorise-installation-alagha.png"
+        image: "/images/services/portail-motorise/service-portail-motorise-installation-alagha.webp"
       },
       {
         title: "Types de portails motorisés",
         text: "Nous intervenons sur différents types de portails :\n\n🚪 **Portail battant**\n➡️ **Portail coulissant**\n🏠 Portails pour **maisons individuelles**\n🏢 Portails pour **entreprises** et copropriétés\n\nChaque solution est choisie selon la configuration du terrain et l'usage.",
-        image: "/images/services/portail-motorise/types-portails-motorises-battant-coulissant-alagha.png"
+        image: "/images/services/portail-motorise/types-portails-motorises-battant-coulissant-alagha.webp"
       },
       {
         title: "Nos prestations",
@@ -572,12 +572,12 @@ const serviceDetails = {
       {
         title: "Options & équipements complémentaires",
         text: "Selon vos besoins, il est possible d'ajouter :\n\n📱 **Commande à distance**\n🔔 **Interphone** ou visiophone\n🚗 Ouverture depuis le **véhicule**\n⚠️ **Éclairage automatique**\n🔌 Pré-équipement **domotique**",
-        image: "/images/services/portail-motorise/options-portail-motorise-commandes-distance-alagha.png"
+        image: "/images/services/portail-motorise/options-portail-motorise-commandes-distance-alagha.webp"
       },
       {
         title: "Pourquoi motoriser votre portail ?",
         text: "🚗 **Confort** d'utilisation au quotidien\n🔐 **Sécurité renforcée**\n🏡 **Valorisation** de votre propriété\n⚡ Installation **fiable et durable**\n🕒 **Gain de temps** et praticité",
-        image: "/images/services/portail-motorise/pourquoi-motoriser-portail-confort-securite-alagha.png"
+        image: "/images/services/portail-motorise/pourquoi-motoriser-portail-confort-securite-alagha.webp"
       },
       {
         title: "Pourquoi nous faire confiance ?",
@@ -597,7 +597,7 @@ const serviceDetails = {
       {
         title: "Facilitez votre quotidien dès aujourd'hui",
         text: "Ne descendez plus de voiture sous la pluie. Un portail motorisé est un **confort indispensable**.\n\nContactez-nous pour une étude personnalisée.",
-        image: "/images/services/portail-motorise/faciliter-quotidien-portail-motorise-alagha-electricite.png"
+        image: "/images/services/portail-motorise/faciliter-quotidien-portail-motorise-alagha-electricite.webp"
       }
     ]
   },
@@ -751,26 +751,16 @@ const ServiceDetail = () => {
                   transition={{ duration: 0.6 }}
                   className={`flex flex-col ${idx % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'} gap-12 items-center`}
                 >
-                  
-<div className="w-full md:w-1/2">
-  <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-gold/10 group"
-    style={{ position: 'relative', width: '100%', paddingBottom: '56.25%' }}>
-    <img
-      src={block.image}
-      alt={block.title}
-      style={{
-        position: 'absolute',
-        top: 0,
-        left: 0,
-        width: '100%',
-        height: '100%',
-        objectFit: 'cover',
-      }}
-      className="transition-transform duration-700 group-hover:scale-110"
-    />
-    <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-  </div>
-</div>
+                  <div className="w-full md:w-1/2">
+                    <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-gold/10 group">
+                      <img
+                        src={block.image}
+                        alt={block.title}
+                        className="w-full h-[350px] object-cover transition-transform duration-700 group-hover:scale-110"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    </div>
+                  </div>
                   <div className="w-full md:w-1/2 space-y-6">
                     <h2 className="text-3xl md:text-4xl font-bold text-gold">{block.title}</h2>
                     <div className="w-16 h-1 bg-gold/50"></div>

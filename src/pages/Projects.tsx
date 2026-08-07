@@ -25,7 +25,7 @@ const projects = [
     title: "Installation électrique complète & panneaux photovoltaïques",
     space: "Maison neuve",
     location: "Trouville-sur-Mer",
-    image: "/images/projects/installation-panneaux-trouville/installation-electrique-panneaux-photovoltaiques-description-trouville.png",
+    image: "/images/projects/installation-panneaux-trouville/installation-electrique-panneaux-photovoltaiques-description-trouville.webp",
     alt: "Installation électrique complète et panneaux photovoltaïques pour une maison à Trouville-sur-Mer, description du projet d'énergie solaire.",
   },
   {
@@ -51,7 +51,7 @@ const Projects = () => {
       <section className="relative py-20 px-6 bg-black overflow-hidden h-[40vh] flex items-center">
         <div className="absolute inset-0 z-0 opacity-30">
           <img
-            src="/images/projects/electricien-itinérant-avec-sac-et-vehicule-societe-hero-projets.png"
+            src="/images/projects/electricien-itinérant-avec-sac-et-vehicule-societe-hero-projets.webp"
             alt="Électricien professionnel itinérant avec sac d'outils et véhicule de société en arrière-plan, prêt pour l'intervention sur site."
             className="w-full h-full object-cover"
           />

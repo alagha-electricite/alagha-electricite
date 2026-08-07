@@ -117,7 +117,7 @@ const Home = () => {
             <div className="absolute -bottom-4 -right-4 w-full h-full border-2 border-gold z-0"></div>
             <div className="relative z-10 overflow-hidden">
               <img 
-               src="/images/home/vehicule-societe-ibrahim-alagha-devant-maison-client-intervention.jpg"
+               src="/images/home/vehicule-societe-ibrahim-alagha-devant-maison-client-intervention.webp"
                alt="Véhicule de la société Ibrahim Alagha Électricité stationné devant une maison cliente, prêt pour une intervention électrique, représentant la fiabilité et la réactivité de l'entreprise."
                className="relative z-10 w-full h-auto transition-transform duration-700 hover:scale-105"
                />

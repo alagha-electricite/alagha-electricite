@@ -29,7 +29,7 @@ const projectDetails = {
       },
       {
         title: "🛠️ Solution mise en place",
-        text: "- Mise en place d'une **ligne dédiée** pour la borne\n- Installation des **protections électriques adaptées**\n- Passage de câble **discret et sécurisé**\n- Fixation murale **propre et durable**\n- **Configuration et mise en service** complète",
+        text: "- Mise en place d'une **ligne dédiée** pour la borne\n- Installation des **protections électriques adaptées**\n- Passage de câble **discret et sécurisé**\n- Fixation sur pied **propre et durable**\n- **Configuration et mise en service** complète",
         image: "/images/projects/borne-recharge-deauville/installation-borne-recharge-22kw-solution-mise-en-place-deauville.webp"
       },
       {
@@ -83,31 +83,31 @@ const projectDetails = {
     space: "Maison neuve",
     location: "Trouville-sur-Mer",
     gallery: [
-      "/images/projects/installation-panneaux-trouville/installation-electrique-panneaux-photovoltaiques-description-trouville.png",
-      "/images/projects/installation-panneaux-trouville/installation-electrique-panneaux-photovoltaiques-contraintes-trouville.png",
-      "/images/projects/installation-panneaux-trouville/installation-electrique-panneaux-photovoltaiques-solution-trouville.jpeg",
-      "/images/projects/installation-panneaux-trouville/installation-electrique-panneaux-photovoltaiques-resultat-trouville.png",
+      "/images/projects/installation-panneaux-trouville/installation-electrique-panneaux-photovoltaiques-description-trouville.webp",
+      "/images/projects/installation-panneaux-trouville/installation-electrique-panneaux-photovoltaiques-contraintes-trouville.webp",
+      "/images/projects/installation-panneaux-trouville/installation-electrique-panneaux-photovoltaiques-solution-trouville.webp",
+      "/images/projects/installation-panneaux-trouville/installation-electrique-panneaux-photovoltaiques-resultat-trouville.webp",
     ],
     blocks: [
       {
         title: "📝 Description du projet",
         text: "Réalisation d'une **installation électrique complète** pour une maison neuve, incluant la mise en place d'un système de **panneaux photovoltaïques** pour la production d'énergie.\n\nLe projet a été conçu dès le départ pour offrir une installation **moderne, évolutive et économe en énergie**, parfaitement adaptée aux besoins actuels et futurs des occupants.\n\nL'ensemble des travaux a été réalisé avec une attention particulière portée à la **qualité**, à la **sécurité** et à l'**optimisation énergétique**.",
-        image: "/images/projects/installation-panneaux-trouville/installation-electrique-panneaux-photovoltaiques-description-trouville.png"
+        image: "/images/projects/installation-panneaux-trouville/installation-electrique-panneaux-photovoltaiques-description-trouville.webp"
       },
       {
         title: "⚠️ Contraintes rencontrées",
         text: "- **Coordination** avec les différents corps de métier sur chantier neuf\n- **Optimisation** des passages de gaines avant fermeture des murs\n- **Intégration** du système photovoltaïque dans l'installation électrique\n- **Répartition équilibrée** des circuits pour une consommation maîtrisée",
-        image: "/images/projects/installation-panneaux-trouville/installation-electrique-panneaux-photovoltaiques-contraintes-trouville.png"
+        image: "/images/projects/installation-panneaux-trouville/installation-electrique-panneaux-photovoltaiques-contraintes-trouville.webp"
       },
       {
         title: "🛠️ Solution mise en place",
         text: "- Réalisation complète de l'installation électrique (**câblage, prises, éclairage, circuits spécialisés**)\n- Installation d'un **tableau électrique moderne** et évolutif\n- Mise en place des **protections conformes** aux normes\n- Installation de **panneaux photovoltaïques** en toiture\n- Raccordement de l'**onduleur** et du système de production\n- Préparation pour **autoconsommation énergétique**\n- **Tests complets** et mise en service",
-        image: "/images/projects/installation-panneaux-trouville/installation-electrique-panneaux-photovoltaiques-solution-trouville.jpeg"
+        image: "/images/projects/installation-panneaux-trouville/installation-electrique-panneaux-photovoltaiques-solution-trouville.webp"
       },
       {
         title: "✅ Résultat",
         text: "- Installation électrique **neuve, fiable et conforme**\n- **Production d'énergie solaire** intégrée\n- **Réduction** de la consommation énergétique\n- Système **évolutif** et adapté aux besoins futurs\n- Finition **propre** et installation optimisée",
-        image: "/images/projects/installation-panneaux-trouville/installation-electrique-panneaux-photovoltaiques-resultat-trouville.png"
+        image: "/images/projects/installation-panneaux-trouville/installation-electrique-panneaux-photovoltaiques-resultat-trouville.webp"
       }
     ],
     cta: "🎯 Vous construisez ou rénovez votre maison ?",
